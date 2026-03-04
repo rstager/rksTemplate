@@ -29,6 +29,7 @@
 ## Traceability Matrix
 
 <!-- Map requirements/scenarios to test cases and ensure bidirectional traceability. -->
+<!-- Use datamodels.yaml and apis.yaml as authoritative programmatic definitions; use design.md for human-readable intent. -->
 
 | Spec Reference | Test Case IDs |
 |---|---|

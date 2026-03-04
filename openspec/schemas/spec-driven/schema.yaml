@@ -174,6 +174,10 @@ artifacts:
       - **Artifact References**: Reference `datamodels.yaml` and `apis.yaml`
       and explain how they map to this design.
 
+      - **Model/API Narrative**: Describe the human-readable purpose and intent
+      of data models and API contracts in design.md, while keeping authoritative
+      programmatic definitions in `datamodels.yaml` and `apis.yaml`.
+
       - **Risks / Trade-offs**: Known limitations, things that could go wrong.
       Format: [Risk] → Mitigation
 
@@ -300,6 +304,10 @@ artifacts:
       - **Traceability Matrix**: Map each spec requirement/scenario to one or
       more test case IDs, and ensure every test case links back to at least one
       requirement.
+
+      - **Source Alignment**: Treat `datamodels.yaml` and `apis.yaml` as
+      authoritative programmatic definitions when deriving automated test cases.
+      Treat `design.md` as the human-readable rationale and intent.
 
       - **Merge Gates**: Confirm all required automated tests must pass before
       merge.

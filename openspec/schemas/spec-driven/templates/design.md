@@ -21,10 +21,12 @@
 ## Data Models Reference
 
 <!-- Reference datamodels.yaml and summarize key model impacts. -->
+<!-- design.md should explain purpose and intent; datamodels.yaml is the authoritative programmatic definition. -->
 
 ## API Contract Reference
 
 <!-- Reference apis.yaml and summarize key endpoint/contract changes. -->
+<!-- design.md should explain purpose and intent; apis.yaml is the authoritative programmatic definition. -->
 
 ## Risks / Trade-offs
 
